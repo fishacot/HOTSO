@@ -172,3 +172,5 @@ Further checks should include longer player sessions, continuous driving through
 ## Collaboration handoff · P02
 
 The local collaboration copy was assembled from the mounted Drive project and the cumulative P02 visual patch. All ten target files matched accepted base hashes before application and all patch payload hashes were verified. See docs/visual-p02/INTEGRATION.md for geometry compatibility constraints. The separate F6 experiment is not included in this handoff. Local verification results are recorded in COLLABORATION.md.
+
+Windows collaboration verification completed. See COLLABORATION.md for checks and limitations.
