@@ -19,3 +19,6 @@ flight-release/
 !.env.example
 *.pem
 *.key
+
+desktop.ini
+Thumbs.db
