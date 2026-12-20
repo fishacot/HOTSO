@@ -1,0 +1,18 @@
+[
+  ["Lime Club","Cafe",160,920,4,14,"Coffee","Lime pie","Brunch"],
+  ["Mango","Retail",110,750,3,11,"Fruit","Juice","Beach kits"],
+  ["Reef Works","Apparel",220,1400,6,23,"Tees","Shorts","Resort sets"],
+  ["Motor Pool","Garage",0,0],
+  ["Pier Cargo","Jobs",0,0],
+  ["Parents' home","Home",0,0],
+  ["Cove Studio","Residence",0,580],
+  ["Bayview House","Residence",0,1100],
+  ["Casa Coral","Residence",0,2300],
+  ["North Supply","Depot",0,0],
+  ["Azure Hall","HQ",0,4200],
+  ["Pearl","Cafe",310,2200,6,22,"Espresso","Salads","Seafood"],
+  ["Portico","Retail",290,2000,5,19,"Gifts","Homeware","Jewelry"],
+  ["Kite","Apparel",380,2600,8,32,"Linen","Suits","Couture"],
+  ["Marlin Villa","Residence",0,4600],
+  ["Sky Loft","Residence",0,6800]
+]

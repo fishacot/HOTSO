@@ -1,0 +1,43 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+Vulkan 1.2.142 - Forward+ - Using Device #0: NVIDIA - GeForce GTX 1050
+
+BOOT 495 ms / 16 sites, 6 signs
+CAPTURE start
+CAPTURE map
+CAPTURE street
+CAPTURE look
+CAPTURE portrait
+CAPTURE reef
+CAPTURE market
+CAPTURE cargo
+CAPTURE shops
+CAPTURE cloth
+CAPTURE atelier
+CAPTURE cafe
+CAPTURE home
+CAPTURE living
+CAPTURE motor
+CAPTURE auto
+CAPTURE coast
+CAPTURE marina
+CAPTURE launch
+CAPTURE bridge
+CAPTURE azure
+CAPTURE hall
+CAPTURE loft
+CAPTURE pearl
+CAPTURE office
+CAPTURE morning
+CAPTURE owner
+CAPTURE plaque
+CAPTURE portfolio
+CAPTURE dusk
+CAPTURE night
+CAPTURE rain
+CAPTURE business
+STATS peak ms 17.022 physics ms 3.524 navigation ms 0.013 static MiB 172.462682723999 video MiB 214.795166015625 primitives 593289.0
+PROFILE GeForce GTX 1050 (1152, 648) 150 frames ms p50 16.664 p95 16.821 calls 579.0 nodes 2675.0
+PAN shadow Full median 16.666 p95 16.892 peak 17.75 calls 607.0
+PAN shadow Nearby median 16.677 p95 16.835 peak 17.024 calls 482.0
+PAN shadow Off median 16.671 p95 16.87 peak 17.356 calls 336.0
+HOTSO QA []

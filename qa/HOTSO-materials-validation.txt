@@ -1,0 +1,24 @@
+HOTSO Sol Bay/Azure: original material pass; no Mixamo
+Validation: official Godot 4.5.1 Linux headless + matched GLES/Mesa offscreen probes (not native game pixels).
+5e026e5e4b108ea01cb3f25926af543f3216ffafcb6fd164e80654888e4f1437  assets/barrier.gdshader
+e361ed7e4e55b9c1b5075068b07478df6544705a6455a3016a02bd8800f95a06  assets/paint.gdshader
+2b3fffe0d154b0227b963654360f5876911acb59e2fd2cf5a47145d9f00973d2  assets/cast.gdshader
+60063262152c205bb6465ca624d74fac3539a799a2644ad228213ad7bc6a5c7f  assets/glass.gdshader
+5199f0f0b38760c8f13e95aeac234990bacf31d2bb4d9119a26f47587b467619  assets/water.gdshader
+5618d673f43dfec8597f621a290452d5912c5a16930f467fe2bb293eea452cc5  assets/sky.gdshader
+38a4e56caffc6e5cb89ce725d525f04a7eb5da9ba3c68fbdcb8cef7edf689941  assets/contact.gdshader
+142b4260c1d8be92d7f5f40c38158c55a2b2b114ea6b994a422eeda18b34d8ee  assets/surface_masks.png
+6643817c3d6a76c08af32502d53c42e98ee74be0e1d3a8575e9bdab73a7aa4bc  src/town.gd
+a82bb237ef65d19fdce0d1981c0a3d593ef839547516010db101d34399c94fc8  src/ride.gd
+dd9be88be097b3c8dc86f5eaa383dc50317972089811f54dc9044a6ab93b4492  src/kit.gd
+336ead235152fb818eb58236450cb3882b8d54e49393f76f77686172513f73c7  tools/bake_surfaces.gd
+dc6108a622ea3485c304e9731f4c05cc2563f6cd5f4e9d7d50582b734a8b1c88  tests/texture_coverage.gd
+
+Regression outputs:
+HOTSO ledger errors []
+HOTSO Prompt 4 persistence: 118/118 checks; 7 legacy look profiles; failures=[]
+HOTSO QA []
+HOTSO_TEXTURE_CHECKS 37662 FAILURES []
+WARDROBE_READABILITY options=39 checks=169 failures=[]
+
+Main, ledger and project settings are unchanged. All 17 city IDs, 13 wardrobe slots, 4 vehicle categories, shuttle, gate, water and atmosphere covered; semantic marks retained.

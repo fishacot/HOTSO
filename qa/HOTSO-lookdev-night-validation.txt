@@ -1,0 +1,99 @@
+HOTSO Sol Bay / Azure | 2026-12-21 Moscow | visual lookdev after Prompt 5
+Requested independent visual pass. Prompt 6 was not started.
+Sources: original HOTSO art. Visual reference (not asset source):
+https://store.steampowered.com/app/3164500/Schedule_I/
+
+SCOPE
+- Street materials, plaster/brick, roofing, glazing and visually distinct vehicle,
+  garment, skin, and water finishes. No original atlas/GLB changes.
+- Sol Bay, Azure, houses, industrial frontages, both waterfronts, the crossing,
+  all 16 interiors, and dry/golden/night/cloud/rain/indoors views.
+- Selected local nighttime fixtures, with unchanged light count and no added
+  shadow casters. Broader lighting remains a distinct cool/warm hierarchy.
+- Fine rain ribbon failure corrected by replacing transparent boxes with
+  tapered billboards with a dead zone/fade close to the camera; no rain inside.
+- Plaza: removed an extra procedural 2 m seam pattern from the exact 27 × 16 m
+  slab only; stone and brass strips remain intact. Exact isolated 736×414 A/B
+  near removed seams has high-pass p90 6.836 → 5.927 / 255; away from seams
+  7.830 → 7.826. Fine stipple persists, so do not infer universal AA cleanup.
+- Water: on the same current-look A/B against the initial water candidate, the
+  far sea/sky luma step fell about 25% in marina daylight, 38% in marina rain,
+  and 45% in the rainy crossing view. Night, quay, protected near water and
+  paired actual-wake samples were unchanged. Forward+ only adjustment.
+- Cove: matched 736×414 exact same-run desk ROI has at least one clipped channel
+  in 39.03% → 11.26% of pixels. Main cupboard median is 178.52 → 177.52 / 255.
+  One existing lamp's power changed; placement, range and color stay fixed.
+
+PHYSICAL AND DATA PROTECTION
+- No changes to site IDs, colliders, entrances, NPC route, seats, business
+  code/HUD, save schema, wardrobe slots, exterior layout or input controls.
+  Native camera rates and real hardware performance were not benchmarked.
+- Independent regression verifies 739 exact colliders, 16 doors/anchors,
+  8 seats, 173 world labels, 22 capsule routes, six business entrances,
+  16 room/frontage recipes, 15 outside probes and all seven weather cases.
+- Known limitations: fine stipple/aliasing in some oblique paving
+  shots continues; shared material wetness can still affect some covered
+  finishes. Original mint crew-neck trim overlaps the jacket collar; that
+  mesh problem is intentionally not changed. No Windows or local F6 branch tested.
+
+REPRODUCTION
+godot --headless --import
+godot --headless --fixed-fps 60 -- --test
+Set disposable absolute HOME and XDG_* roots (never use a player-saved
+profile); set P4_QA_DATA equal to XDG_DATA_HOME, then:
+godot --headless --fixed-fps 60 -s res://tests/lookdev_map_gate.gd -- --night-candidate
+Use a real OS window set to Forward+ and a fresh profile, set HOTSO_CAPTURE_DIR
+to an absolute directory, then run godot --resolution 736x414 --audio-driver Dummy
+-s res://tests/lookdev_native_capture.gd. A comma-separated HOTSO_CAPTURES
+selects views. For the three actual walk poses, run
+godot --resolution 736x414 --fixed-fps 60 --audio-driver Dummy
+-s res://tests/lookdev_native_walk.gd. Play testing still uses the original
+entry scene scenes/hotso.tscn. No tests or captures are performance results.
+
+EXACT FINAL RESULTS
+HOTSO_NATIVE_DISPLAY X11 forward_plus vulkan | llvmpipe (LLVM 19.1.7, 256 bits) | (736, 414)
+HOTSO_NATIVE_CAPTURES 42 FAILURES []
+HOTSO_NATIVE_WALK forward_plus distance 4.01481103897095 [{"at":[17.5,0.0419999994337559,1.70000004768372],"eye":[17.5,1.65200006961823,1.70000004768372],"label":"sol-walk-a"},{"at":[15.5436525344849,-0.0191585347056389,1.70000004768372],"eye":[15.5436525344849,1.59084153175354,1.70000004768372],"label":"sol-walk-b"},{"at":[13.4856548309326,-0.0191639736294746,1.70000004768372],"eye":[13.4856548309326,1.59083604812622,1.70000004768372],"label":"sol-walk-c"}]
+HOTSO_LOOKDEV_CHECKS 411 FAILURES []
+HOTSO_P5_ENTRY 34/34 []
+HOTSO ledger errors []
+HOTSO QA []
+HOTSO_PRACTICAL_CHECKS 53 FAILURES []
+HOTSO Prompt 4 persistence: 118/118 checks; 7 legacy look profiles; failures=[]
+HOTSO PROMPT 5 PORTFOLIO 94/94 passed
+WARDROBE_READABILITY options=39 checks=169 failures=[]
+Independent clean copy: 26 pinned files matched. Control drive reached 170.168 m
+after 142.168 m in 699 physics ticks, zero collision or stall frames. Exact
+geometry tracer: 28,086 emitted recipe instances before and after, zero
+transforms added or removed (10 micrometre quantization), 422 tint replacements.
+42 before/after static pairs include all 16 premises; a further three live
+walk poses were matched byte-for-byte in coordinates, 4.014811 m traveled.
+No renderer warning or error in the Forward+ captures. No GPU FPS claim.
+
+EXACT CANDIDATE SHA-256 PINS
+9f088e0626d9cbc3c98ad318d7e3b78ea1bb26df056a22aa86248ca2882e595d  src/main.gd
+74c1ce215c54a77b692c3ff91ea598a1bf1cdeb2d0e026b62679f3d8a6b227fc  src/town.gd
+802a87d06f972b128fbc811da6e21e0fd8d28ba7ddc098a18dbfb3c62d826b37  src/streets.gd
+062c4e284417a7d3c0593da4b0ec95f16570695e5a5c0c302d35ebe7be95b3b1  src/public_space.gd
+167af35add500199708bc2d57d95dce7a29a593e154813393b10c0de87b436ff  src/rooms.gd
+0d0d4e9522a9aaf64c0fc773752a04adb0e4a77895f77c1b4bb34063d5414fa2  src/interiors.gd
+6e4696559956d31b16f0a8ee10c3d641342b42d3568791680fc087a9d2a3435e  src/light.gd
+6f4c8ef7bfb5ba2c0f100d9438dd6124e3bb000fe09d207157dfb5df9baac9b2  src/ride.gd
+6bc3d367f63307083194e4866e78b7756c16061e4b9e1eca00039ba7cfc3cbce  src/ledger.gd
+2667f754d93c1b9e919f043cf9a6ee4ecb2a14c4bd147734bbf4695e3def5c19  src/hud.gd
+0503775468fad452d3bc2af190a95a9d24c2f29132dbee1501c9f6434d008a7f  assets/paint.gdshader
+ed16da53ddd7225212f192ea9c347083f071b52abba8b7deb7bd4eb83cfe257f  assets/water.gdshader
+883ff466a0347b7d972c957ee8a7bbc4351fddecc7b873d867600aa6ccf129c7  assets/rain_streak.gdshader
+b58c072e932b7d062449ce14c6faaeb4486e38f7619f958ade12fbca6d8ef88d  assets/glass.gdshader
+3ec97dbac6dea78a73be92a7f0d2233bca35fd0066cd5030d7a4d1c3bb5d1cfd  assets/sky.gdshader
+bbd7c9542efb23f020e67d73312a250099a0e74da9436dc1a6155b557b0fcea0  assets/cast.gdshader
+142b4260c1d8be92d7f5f40c38158c55a2b2b114ea6b994a422eeda18b34d8ee  assets/surface_masks.png
+1ae9b1460968e8be9fff90e9edb76ce34db0c0062d8d44a2887fe5b4f2e89ad5  assets/locals.glb
+9b8f9d8dbaf6fa8b9aabc481d96b299603b59eea3a47a87f5e4347c90d8a4b93  assets/architecture.glb
+d13fedaf204a324f508b4ae398611225691e9045d326d5df661d43f0f1c00a7b  project.godot
+2ee5b739774542d05b7da6e7fa989e753ff74f30e761c7082ba0f7382e8370ee  tests/lookdev_map_gate.gd
+d232dc5973c8ac1607950e0d8d6a7f12d66130d57d10c6ef8c44a474d085b093  tests/lookdev_map_gate.gd.uid
+fd723c0a67c043f5737204becb46408d2a9521700075167253ad16c876dfc698  tests/lookdev_native_capture.gd
+afa1c333ad0cbbdf844d511c11c9464405ece9fb74dd4f4cb3ad64f24ca51452  tests/lookdev_native_capture.gd.uid
+5f92a1a17ba791fc75f86bae3d94ae08102710f207d9ce4390804e3e4ff9d0eb  tests/lookdev_native_walk.gd
+e5104cd77452c4dc1e77a03896dd83aa082c13955e987dcc8482e899b0c2f665  tests/lookdev_native_walk.gd.uid

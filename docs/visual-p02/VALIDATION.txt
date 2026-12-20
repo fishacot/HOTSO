@@ -1,0 +1,154 @@
+HOTSO — P02, cumulative material and lighting package
+Verified P01 is the immediate baseline; original Drive F2 remains supported.
+No map layout, authored geometry, meshes, collision, project settings,
+inputs, flight controls, saved-state or progression file is to be replaced.
+P01 package and its visual shadow improvement remain in this cumulative
+version. Optional P01 shelter recipe is not activated or bundled in P02.
+
+P02 accepted-lane evidence (all native software Vulkan, Godot 4.5.1 Forward+;
+standalone diagnostics are labeled separately):
+- Materials: wood now respects actual narrow pieces, instead of drawing
+  transverse fake plank joints across benches; 4 same-game 1280x720 captures,
+  HP90 bench back 2.893→2.401, seat 1.888→1.598. Static street pavement
+  high-frequency metric rose in some regions; this is not a universal
+  noise reduction claim. Other material branches/sign emissions protected.
+- Glazing/contact: four paired real scene views at 736x414. Day Mango shelf
+  local contrast gradient 7.35→8.61, checkout 9.10→9.85, sign control
+  unchanged; Family window night contrast span 139.93→148.95. Rain outlook
+  road median Y 77.16→75.37, sill 160.84→160.98. Garage tyre grounding
+  retained, nearby median 113.93→113.82. 94 closed glass boxes, backface
+  culling reviewed; must recheck if owner creates single-sided planes.
+- Character: approved B variant improves material separation of fabrics,
+  shoes and skin, original GLB, palette and animation untouched. Actual
+  diagnostic 720p pair/triplet sheet: charcoal coat night median Y
+  31.22→32.15 vs rejected A 30.36; cloth separation retained. The
+  character's stylized shapes are unchanged; later character modeling is a
+  distinct requested stage. B 169/169 wardrobe checks, actual 4 diagnostic
+  frames. Differences in time-driven sky/reflection mean exact causal
+  comparisons should focus on matched daylight.
+- Atmosphere: fair-weather grade redistributes light, preserving the P01
+  storm coefficients and glow/cascade settings. Native 6/6 at 720p,
+  no failures. Sol night sky median 66.2→60.5, warm entry 124.5→122.7,
+  asphalt 57.5→54.7, near-white 0.218→0.206%. Dark character head/torso
+  62.7→62.3 (near-black fraction decreased). Reef floor/worktop remain
+  readable, 150→148.7 / 121.3→119.0. Rain far sea 88.5→87.3 and
+  foredeck 72.5→71.3, no hard sea join after deliberately rejecting
+  a more aggressive storm trial. Exact storm parity 146/146.
+- Water R1: 17+17 actual diagnostic 960x540 frames, original wave displacement,
+  wake, shore controls and ride logic unchanged. Grazing moving horizon
+  luma frame delta 2.217→0.901 (−59.4%), distant wake .345→.268 (−22.4%);
+  near wake RGB error .007/255, rain near .0005, marina water median
+  114.58→113.94; grazing swath darker by about 8.7/255. Not all near
+  tessellation/reflection aesthetics improved; repeated crest replacement
+  studied separately.
+- Rain streak: 24 real diagnostic 720p frames for 40 billboards at 2,5,9,14 m.
+  Footprint minimum 1.75 px with compensating alpha: 14m energy CV
+  1.0072→0.3448%, 9m 1.5658→0.0921%, near bands identical. Far visibility
+  mean increases ~9–13%; particle count/placement/geometry unchanged.
+  A controlled visual anti-aliasing result, not whole-map temporal proof.
+
+P01 validation remains on file, but P02 needs exact final integrated testing
+before it should be promoted. Native Windows and hardware FPS unverified.
+
+Exact paint R2 final: 736x414 two-camera matched incremental native test
+vs R1; mint median RGB chroma 69→59 (Y 126.33→127.66), warm peach
+chroma 90→90 at Y 165.30, sign chroma unchanged. R2 only selective cool
+mineral finish color, R1 bench/road/sidewalk shader branches retained.
+Exact source 122 runtime paths, 8 P01 changed visual files, 10 cumulative
+F2 changes. Independent exact final clean Godot 4.5.1 gate passed 411/411
+map, 739 shapes, 16 doors, full gameplay and ledger [], 118/118 persistence.
+Root also passed 169/169 wardrobe + 34/34 entry. Exact cumulative guard
+12/12 (F2, P01, mixed, conflict refusal with no writes, unrelated external
+geometry retained, idempotent). No main source or user saves modified.
+
+FULL NATIVE MAP COVERAGE AND RESOLUTION
+- Exact P02 root: 14/14 primary and 28/28 additional real Godot 4.5.1
+  Forward+ Vulkan 1280×720 captures. All 42 fixed game viewpoints, including
+  all 16 business/home interior sites, were inspected. Exact P01 12
+  existing + 30 new render captures decoded to the matching 42 keys; all
+  84 PNGs are separately archived with per-file SHA-256. Animated
+  water/rain/sky/characters may vary in time between screenshots.
+- Exact P02 6/6 1920×1080 and 6/6 960×540 game captures, no failures.
+  Same declared game path, command-line resolution only; project settings
+  unchanged. This is scene legibility/raster proof on software Vulkan,
+  not hardware FPS or Windows validation.
+- Integrated P02 vs P01 static region high-pass p90: Sol road
+  1.9960→1.1444 (~42.7% lower), sidewalk 2.7312→2.5536 (~6.5% lower),
+  Reef floor 4.098→3.693 (~9.9% lower). Some edges increase contrast.
+  Same-camera route temporal reprojection proof: 12+12 frames (8 moving,
+  4 locked) of the exact game; moving road high-band adjacent residual
+  .610→.605/255 (essentially unchanged); moving sidewalk .801→.897
+  (small increase, locked .391→.460). Do not claim generic moving-camera
+  crawl reduced across the map. Isolated water and rain improvements are
+  independently validated, not universal claims.
+- Broad gallery review found no severe missing surfaces/stock, detached
+  contacts or illegible exits, but deliberate night key/fill contrast
+  lowers some scene medians (Portico night approximately -8.45/255,
+  Azure plaza night -7.16); deepest sampled road regions remain readable.
+  A close Lime visitor still reads dim under local light (mixed color and
+  lighting), high-contrast foliage geometry and physical sea-horizon edge
+  remain visible. These are future scoped issues, not claimed resolved.
+- Patch round-trip: both Git unified patches apply-check and actual apply
+  to exact F2/P01 disposable trees, all 10 cumulative hashes.
+- Optional portable window shader: closed-box mode is opt-in and pixel
+  identical to accepted P02 in the small 640×360 Vulkan witness; explicit
+  open-plane mode displays both sides of a single polygon. Do not apply
+  open flag to a closed box (double tint). 7/7 captures, 6/6 assertions.
+  No default code/binding in P02 changes.
+Full 42 matched-view proof archive verified by an independent agent:
+HOTSO-P02-42-Matched-Native-Views.zip, 52,474,369 bytes,
+SHA-256 529317b811c0ad9ccd7ff3fab0a18aa884ef6fd54ed3438e88211f8f306b0fb0,
+all 84 exact PNGs CRC/dimension/hash-pinned; Drive checksum confirmed.
+https://drive.google.com/file/d/1l3BIQbfQPaElspF8K_6iBiwo-Comrp5H/view?usp=drivesdk
+After freeze, additional optional wet-shadow variant (not included in the
+default install) was actually tested: 3/3 matched 720p clear/wet eyes; in
+bridge rain, penumbra 3.59→4.26 pixels, high-pass p90 within edge
+2.876→1.266 (−56%) and outside edge 5.630→4.158 (−26%). Lit and shaded
+level nearly unchanged; close lamp-foot median 128.87→129.01, no visibly
+detached shadow in tested views. Exact variant scope only src/light.gd;
+root independent 411/411 map, gameplay/ledger[], wardrobe169, entry34
+passed. See optional/wet-shadow/README.md and per-variant pin. Not part
+of the exact P02 42-view comparison or auto-installer.
+Portable pane additional optional actual game witness: 3/3 native
+960×540 Mango door/display views (P02 baseline, repeat, optional closed).
+Whole RGB mean absolute difference repeat→optional .4144 versus ordinary
+base→repeat .4933; door pane .4299 vs .5532, right display .3979 vs .5444.
+Visually unchanged, within ordinary animated shadow variation. Tiny isolated
+fixture demonstrates true exact pixel equality; whole-scene does not.
+Optional manual material assignment witness (not installed): exactly 42
+Mango awning components tagged as cloth and six bridge structural components
+tagged as cast mineral instead of generic paint. Native 4/4 736×414
+same-game captures, unchanged 48 transforms/RGB and 739 colliders;
+two fabric median Y changes 127.61→124.20, 131.04→124.92; pylon
+138.37→135.37, 137.37→134.58; road control exactly 120.72.
+This is a modest physically sensible material assignment, not a large
+graphic change. Manual code hunks for the main geometry owner only.
+No source geometry change or automatic application is part of P02.
+Literal optional material-ID patched runtime vs exact P02 inspected
+28,086 visual recipes; 48 intended finish tags only; full 739 collision
+type/transform/dimension digest exactly identical. No forced application
+to new geometry.
+
+Screenshot-harness hygiene (not a gameplay source fix):
+The previous deterministic paused harness froze six visitor meshes at a
+shared origin before the first normal street_life tick, causing a small
+overlapped/z-fighting actor in some old before and after street/character
+frames. A headless exact-game probe verified that the existing original
+street-life tick places visible visitors at three distinct real positions.
+A disposable external capture harness called only the existing
+street_life(0) and restored original body/traffic/camera transforms and
+other fixture state. Native 2/2 corrected 720p views per exact P01/P02
+(01 Sol day and 24 character day), same three unique origins and exact
+camera/body/traffic assertions; no runtime source or assets changed.
+See P02-capture-visitor-fixture-correction.png and
+HOTSO-P02-Clean-Gameplay-Proof.jpg. The raw 42-pair archive still records
+the original identical harness on both versions; material comparisons
+exclude the coincident actor region.
+Six exact P01 baseline 1920×1080 captures were also obtained with the
+same ordered six-camera sequence as P02 1080p (6/6, no failures). Native
+matched P01/P02 1080 proof with per-PNG digests is in evidence. Same
+camera/phase controls; animated effects may still differ in render timing.
+Independent same-sequence 1080p comparison: Sol road high-pass p90
+2.068→1.856 (−10.3%); Reef floor 5.813→5.098 (−12.3%); 1080p sidewalk
+3.048→3.333 (+9.3%, no cross-resolution sidewalk smoothing claim);
+lamp contact still legible. These are localized, static matched regions.

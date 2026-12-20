@@ -1,0 +1,21 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+BOOT 303 ms / 16 sites, 6 signs
+Idle wrist [X: (0.999488, 0.031969, 0.00128), Y: (0.029712, -0.942259, 0.333563), Z: (0.011869, -0.333355, -0.942727), O: (0.335039, 0.790999, 0.060747)] grip (0.337446, 0.714676, 0.087766)
+Idle lower ankle height range: 0.10768219828606 to 0.11870643496513
+Walk lower ankle height range: 0.11988067626953 to 0.12790879607201
+Run lower ankle height range: 0.10852828621864 to 0.19170013070107
+Turn lower ankle height range: 0.12301257252693 to 0.12375721335411
+Sit wrist [X: (0.989362, -0.145365, -0.005818), Y: (-0.019398, -0.171446, 0.985002), Z: (-0.144183, -0.97441, -0.172442), O: (0.277387, 0.68073, 0.275186)] grip (0.275816, 0.666843, 0.354972)
+Sit lower ankle height range: 0.22381040453911 to 0.22381040453911
+Reach lower ankle height range: 0.10736098885536 to 0.11862871050835
+Outfit 0 ["Style0"] ["Face0"]
+Outfit 1 ["Style1"] ["Face1"]
+Outfit 2 ["Style2"] ["Face2"]
+Outfit 3 ["Style3"] ["Face3"]
+Outfit 4 ["Style4"] ["Face4"]
+Outfit 5 ["Style5"] ["Face0"]
+12 Blender modules, 109 palm bases, six shop signs, six home approaches, suite paths, bench exits, pier and plaza
+Shuttle yield and restart, shadows, seating, parcel, wardrobe variants, wheel travel, driver visibility and wake
+16 entry/exit pairs, deliveries, lease, stock, opening, gate, crossing, 4 vehicle types with steering, walls and sea limits, wardrobe, map
+HOTSO QA []

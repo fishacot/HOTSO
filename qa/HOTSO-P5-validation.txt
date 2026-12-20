@@ -1,0 +1,62 @@
+HOTSO | Prompt 5 Business Simulation Upgrade | 2026-12-20
+Engine: Godot 4.5.1.stable.official.f62fdbde1, Linux headless.
+Scope: clean project import; no native Windows, presented GPU render or performance measurement.
+Only disposable synthetic game profiles (HOME/XDG), no player data.
+
+Exact candidate evidence:
+HOTSO_P5_PHASE --prepare-v1 CHECKS 4 FAILURES []
+HOTSO_P5_PHASE --exercise-p5 CHECKS 297 FAILURES []
+HOTSO_P5_PHASE --reload-p5 CHECKS 26 FAILURES []
+HOTSO_P5_PHASE --world-p5 CHECKS 28 FAILURES []
+HOTSO_P5_ENTRY 34/34 []
+HOTSO ledger errors []
+HOTSO QA []
+HOTSO_P5_SCENE_CHECKS 253 FAILURES []
+HOTSO_PRACTICAL_CHECKS 53 FAILURES []
+HOTSO Prompt 4 persistence: 118/118 checks; 7 legacy look profiles; failures=[]
+HOTSO PROMPT 5 PORTFOLIO 94/94 passed
+WARDROBE_READABILITY options=39 checks=169 failures=[]
+
+Checks include a freeze of a disposable save from the pre-Prompt 5
+ledger, byte-read-only preview, then real Godot save and another engine
+process testing exact restoration and an additional autonomous trade.
+SHA of pre-upgrade synthetic fixture:
+db31101b2f61baab3ef95b95a0cab44a95811aaead87930b359d785c6e7d4fba
+SHA of synthetic new checkpoint:
+6f0723f56d1b1007a84a7891b1cc6f4f3e677d52bf1e85c64800523cab3ff150
+The fixture bytes are not part of the handoff.
+
+Scoped component checks before integration: HUD layout and keyboard/mouse at
+960x540, 1280x720 and 1920x1080 (203); facade mounting and label geometry
+(332); all six interiors' reserved tabletop fit and visibility (164).
+These are layout/geometry checks, not screenshots.
+
+Six upgraded stores retain 739 collider shapes, 16 site and door transforms,
+8 seats and unchanged NPC routes and 22 protected capsule probes. The original
+scene check deliberately pinned pre-Prompt 5 main and ledger byte hashes; its
+code remains unchanged. The new scene regression uses the approved new pins
+and compares the unchanged physical movement methods against the old bytes.
+
+Reproduce: set HOME, XDG_CONFIG_HOME, XDG_CACHE_HOME and XDG_DATA_HOME to
+disposable locations. Match P5_QA_DATA, P4_QA_DATA and HOTSO_P5_ENTRY to the
+absolute XDG_DATA_HOME where required. For the legacy comparison, run the
+new tests/prompt5_business_gate.gd in a COPY of the previous stage first
+with -- --prepare-v1, then run it in the new project with -- --exercise-p5
+and -- --reload-p5 in separate engine processes, using the same test-only
+XDG profile. The -- --world-p5 mode runs in a separate fresh profile.
+Use another fresh profile for tests/prompt5_entry_test.gd,
+tests/prompt5_portfolio_test.gd and tests/prompt5_scene_regression.gd.
+
+Exact implementation/test pins:
+be9ee61cddb6ecfbc25f8729c716597898ea840660b05a3b47864007ccb3dd54  src/main.gd
+773375ca33847c1683bee5b0702f49f8c5f060fb0951ad8ccbd032a7863e95ce  src/town.gd
+6bc3d367f63307083194e4866e78b7756c16061e4b9e1eca00039ba7cfc3cbce  src/ledger.gd
+2667f754d93c1b9e919f043cf9a6ee4ecb2a14c4bd147734bbf4695e3def5c19  src/hud.gd
+8f9e0c26aa71d6caf8c5fddc469bc4d25bb6f37494dba54891ed48b0aedc067b  src/business_frontage.gd
+21695868fcd38c8c7e28bff400911aa4a94b4ea5b99c9402b65356bf58c0cc64  src/business_interior.gd
+284c2b0b5af0d3b11bb403ee4519bb58da7ec80243702028e1d2d5f19e543734  src/portfolio.gd
+67b0736c898babf8474a09f0bb1bc22572c63d04ed080ddf77b0cc91394fbb55  src/business_ui.gd
+17e58e088ea2daa7e955c515efc6f524646a442159cddf1249812b9844eb073e  tests/prompt5_business_gate.gd
+c4b2e5d3648db99ee6a1f87c13f3a3c7868efb068745e22c10d17bcbde2f0c13  tests/prompt5_entry_test.gd
+e5c84aad21cf639d8c2f37e1158832baa5296916882a30898911ff9da4a40f72  tests/prompt5_portfolio_test.gd
+950eb6a1ed2f7502532de2542c9142ad2f07ea66f33b25f5ed8593a4c847ce7d  tests/prompt5_scene_regression.gd

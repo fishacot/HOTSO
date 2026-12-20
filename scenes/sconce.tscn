@@ -1,0 +1,35 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="BoxMesh" id="Block"]
+
+[node name="Sconce" type="Node3D"]
+
+[node name="Plate" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.22, 0, 0, 0, 0.48, 0, 0, 0, 0.09, 0, 0, 0)
+mesh = SubResource("Block")
+metadata/finish = "263443"
+metadata/material_id = 11
+
+[node name="Light" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.142, 0, 0, 0, 0.334, 0, 0, 0, 0.134, 0, 0, 0.108)
+mesh = SubResource("Block")
+metadata/finish = "ffd699"
+metadata/material_id = 4
+
+[node name="Cap" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.242, 0, 0, 0, 0.06, 0, 0, 0, 0.25, 0, 0.192, 0.107)
+mesh = SubResource("Block")
+metadata/finish = "b98046"
+metadata/material_id = 11
+
+[node name="Foot" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.242, 0, 0, 0, 0.06, 0, 0, 0, 0.25, 0, -0.192, 0.107)
+mesh = SubResource("Block")
+metadata/finish = "b98046"
+metadata/material_id = 11
+
+[node name="Rib" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.023, 0, 0, 0, 0.37, 0, 0, 0, 0.026, 0, 0, 0.181)
+mesh = SubResource("Block")
+metadata/finish = "253342"
+metadata/material_id = 11

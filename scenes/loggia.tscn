@@ -1,0 +1,125 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="BoxMesh" id="Block"]
+
+[node name="Loggia" type="Node3D"]
+
+[node name="Coping" type="MeshInstance3D" parent="."]
+transform = Transform3D(3.04, 0, 0, 0, 0.085, 0, 0, 0, 0.11, 0, 0.97, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "ad6740"
+metadata/material_id = 5
+
+[node name="Shoe" type="MeshInstance3D" parent="."]
+transform = Transform3D(2.98, 0, 0, 0, 0.073, 0, 0, 0, 0.075, 0, 0.17, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "243947"
+metadata/material_id = 11
+
+[node name="Corner0" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.073, 0, 0, 0, 0.966, 0, 0, 0, 0.084, -1.45, 0.54, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "243947"
+metadata/material_id = 11
+
+[node name="Return0" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.076, 0, 0, 0, 0.08, 0, 0, 0, 1.13, -1.45, 0.97, 0.59)
+mesh = SubResource("Block")
+metadata/finish = "ad6740"
+metadata/material_id = 5
+
+[node name="Anchor0" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.062, 0, 0, 0, 1, 0, 0, 0, 0.064, -1.45, 0.53, 0.16)
+mesh = SubResource("Block")
+metadata/finish = "243947"
+metadata/material_id = 11
+
+[node name="Corner1" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.073, 0, 0, 0, 0.966, 0, 0, 0, 0.084, 1.45, 0.54, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "243947"
+metadata/material_id = 11
+
+[node name="Return1" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.076, 0, 0, 0, 0.08, 0, 0, 0, 1.13, 1.45, 0.97, 0.59)
+mesh = SubResource("Block")
+metadata/finish = "ad6740"
+metadata/material_id = 5
+
+[node name="Anchor1" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.062, 0, 0, 0, 1, 0, 0, 0, 0.064, 1.45, 0.53, 0.16)
+mesh = SubResource("Block")
+metadata/finish = "243947"
+metadata/material_id = 11
+
+[node name="Picket0" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, -1.323, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket1" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, -1.083, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket2" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, -0.843, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket3" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, -0.603, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket4" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, -0.363, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket5" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, -0.123, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket6" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, 0.11699999999999999, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket7" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, 0.357, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket8" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, 0.597, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket9" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, 0.8370000000000002, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket10" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, 1.077, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11
+
+[node name="Picket11" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.037, 0, 0, 0, 0.785, 0, 0, 0, 0.042, 1.3169999999999997, 0.554, 1.11)
+mesh = SubResource("Block")
+metadata/finish = "284353"
+metadata/material_id = 11

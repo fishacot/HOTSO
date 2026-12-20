@@ -1,0 +1,24 @@
+config_version=5
+
+[application]
+config/name="HOTSO"
+config/icon="res://assets/sun.svg"
+run/main_scene="res://scenes/hotso.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=810
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+environment/ssao/quality=2
+environment/ssao/blur_passes=2
+anti_aliasing/quality/msaa_3d=0
+anti_aliasing/quality/use_taa=true
+anti_aliasing/quality/screen_space_aa=0
+lights_and_shadows/directional_shadow/size=2048
+environment/defaults/default_clear_color=Color(0.38,0.66,0.9,1)

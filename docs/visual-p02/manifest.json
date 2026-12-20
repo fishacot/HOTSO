@@ -1,0 +1,101 @@
+{
+  "base": "F2 or verified P01",
+  "scope": "cumulative P02 textures/materials/lighting only, no geometry",
+  "files": [
+    {
+      "path": "assets/barrier.gdshader",
+      "before": "5e026e5e4b108ea01cb3f25926af543f3216ffafcb6fd164e80654888e4f1437",
+      "accepted_bases": [
+        "5e026e5e4b108ea01cb3f25926af543f3216ffafcb6fd164e80654888e4f1437",
+        "f74ed8568f3e3cd2afd0dd4d51984fe984e07117001f297dffca72909e094dfe"
+      ],
+      "after": "f74ed8568f3e3cd2afd0dd4d51984fe984e07117001f297dffca72909e094dfe",
+      "previous_p01": "f74ed8568f3e3cd2afd0dd4d51984fe984e07117001f297dffca72909e094dfe"
+    },
+    {
+      "path": "assets/cast.gdshader",
+      "before": "bbd7c9542efb23f020e67d73312a250099a0e74da9436dc1a6155b557b0fcea0",
+      "accepted_bases": [
+        "bbd7c9542efb23f020e67d73312a250099a0e74da9436dc1a6155b557b0fcea0"
+      ],
+      "after": "17c2c6c7f8ef45e7df65acb8d9eae17397689891dd5f7892f254684b8dc6ca97",
+      "previous_p01": "bbd7c9542efb23f020e67d73312a250099a0e74da9436dc1a6155b557b0fcea0"
+    },
+    {
+      "path": "assets/contact.gdshader",
+      "before": "38a4e56caffc6e5cb89ce725d525f04a7eb5da9ba3c68fbdcb8cef7edf689941",
+      "accepted_bases": [
+        "38a4e56caffc6e5cb89ce725d525f04a7eb5da9ba3c68fbdcb8cef7edf689941"
+      ],
+      "after": "e40892070a7147f2cc67d7422059ede540a193d77575f47f52d34f139cfbaff8",
+      "previous_p01": "38a4e56caffc6e5cb89ce725d525f04a7eb5da9ba3c68fbdcb8cef7edf689941"
+    },
+    {
+      "path": "assets/glass.gdshader",
+      "before": "b58c072e932b7d062449ce14c6faaeb4486e38f7619f958ade12fbca6d8ef88d",
+      "accepted_bases": [
+        "b58c072e932b7d062449ce14c6faaeb4486e38f7619f958ade12fbca6d8ef88d"
+      ],
+      "after": "650074fdd1a18aba8dcca6c590ad37e8f4cacdf1ce38cadd7e71f40755917a64",
+      "previous_p01": "b58c072e932b7d062449ce14c6faaeb4486e38f7619f958ade12fbca6d8ef88d"
+    },
+    {
+      "path": "assets/paint.gdshader",
+      "before": "0503775468fad452d3bc2af190a95a9d24c2f29132dbee1501c9f6434d008a7f",
+      "accepted_bases": [
+        "00a4cbab355a91bd0921d3b3da4013af894123fa68cba55875c00f18a2a359c1",
+        "0503775468fad452d3bc2af190a95a9d24c2f29132dbee1501c9f6434d008a7f"
+      ],
+      "after": "a4481a9b26adc1613a65690a0b4e60c38517192dc698210b251c965f0fbf579b",
+      "previous_p01": "00a4cbab355a91bd0921d3b3da4013af894123fa68cba55875c00f18a2a359c1"
+    },
+    {
+      "path": "assets/rain_streak.gdshader",
+      "before": "883ff466a0347b7d972c957ee8a7bbc4351fddecc7b873d867600aa6ccf129c7",
+      "accepted_bases": [
+        "883ff466a0347b7d972c957ee8a7bbc4351fddecc7b873d867600aa6ccf129c7"
+      ],
+      "after": "fab6a06b59e1bbba299296b16360fb53911a47df1d9f0df88da87b08f7ae3ead",
+      "previous_p01": "883ff466a0347b7d972c957ee8a7bbc4351fddecc7b873d867600aa6ccf129c7"
+    },
+    {
+      "path": "assets/sky.gdshader",
+      "before": "3ec97dbac6dea78a73be92a7f0d2233bca35fd0066cd5030d7a4d1c3bb5d1cfd",
+      "accepted_bases": [
+        "3ec97dbac6dea78a73be92a7f0d2233bca35fd0066cd5030d7a4d1c3bb5d1cfd"
+      ],
+      "after": "8bbeb6e6cf4541b33bc64f8612c3fe3f0e532334bb61676383c3d9eb7546c4e3",
+      "previous_p01": "3ec97dbac6dea78a73be92a7f0d2233bca35fd0066cd5030d7a4d1c3bb5d1cfd"
+    },
+    {
+      "path": "assets/water.gdshader",
+      "before": "ed16da53ddd7225212f192ea9c347083f071b52abba8b7deb7bd4eb83cfe257f",
+      "accepted_bases": [
+        "a238e1ab56c227de41acf9d11d73c39e1f75b8c07e0f4235c4072d40ce48b8e5",
+        "ed16da53ddd7225212f192ea9c347083f071b52abba8b7deb7bd4eb83cfe257f"
+      ],
+      "after": "434f6e1be5509d40ffad4699eade0da95b37ef20fcfd5a01ce71b9297bde6115",
+      "previous_p01": "a238e1ab56c227de41acf9d11d73c39e1f75b8c07e0f4235c4072d40ce48b8e5"
+    },
+    {
+      "path": "src/light.gd",
+      "before": "6e4696559956d31b16f0a8ee10c3d641342b42d3568791680fc087a9d2a3435e",
+      "accepted_bases": [
+        "6e4696559956d31b16f0a8ee10c3d641342b42d3568791680fc087a9d2a3435e",
+        "e304e46b5cf436211abebaac175124cd8ce4d5388134f00af0d7569e80801e85"
+      ],
+      "after": "b4b41ea80e6196443ba43b9be3fed00f99f29b07a6f35062411adda3650cf999",
+      "previous_p01": "e304e46b5cf436211abebaac175124cd8ce4d5388134f00af0d7569e80801e85"
+    },
+    {
+      "path": "src/ride.gd",
+      "before": "6f4c8ef7bfb5ba2c0f100d9438dd6124e3bb000fe09d207157dfb5df9baac9b2",
+      "accepted_bases": [
+        "6f4c8ef7bfb5ba2c0f100d9438dd6124e3bb000fe09d207157dfb5df9baac9b2",
+        "c076ed74035c172d258aa69f8960285ae7e38bf81104d35583d30b69c4a4c42b"
+      ],
+      "after": "c076ed74035c172d258aa69f8960285ae7e38bf81104d35583d30b69c4a4c42b",
+      "previous_p01": "c076ed74035c172d258aa69f8960285ae7e38bf81104d35583d30b69c4a4c42b"
+    }
+  ]
+}

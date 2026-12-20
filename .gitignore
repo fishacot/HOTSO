@@ -1,0 +1,21 @@
+.godot/
+.tools/
+release/
+*.blend1
+__pycache__/
+
+
+# Keep licensed motion sources local
+art/mixamo/*.fbx
+art/mixamo/*.FBX
+
+# Local builds and credentials
+flight-release/
+*.exe
+*.pck
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key

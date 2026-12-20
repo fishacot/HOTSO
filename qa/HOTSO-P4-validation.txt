@@ -1,0 +1,37 @@
+HOTSO · Prompt 4 · Sol Bay/Azure
+Runtime: official Godot 4.5.1 Linux headless. Isolated empty HOME and XDG. No GPU/Windows frame claim.
+Source/render: Blender 4.3.2. The model comparison PNG is offline.
+
+Publication sources tested (SHA-256):
+1554c10e353f48ef40d0dc8898b0427a970903314b0f8acbf1b277280fb01472  art/cast.py
+6edbd248d50772f8741b5e19ceb0459d73ef5f5e1dc7e8e2e9b9b0b3c8f65e84  art/locals.blend
+1ae9b1460968e8be9fff90e9edb76ce34db0c0062d8d44a2887fe5b4f2e89ad5  assets/locals.glb
+6557cdfcf90ea9a13d63ee7cb3d40a573b9b75d7d0e4902f32b4f247450da9e2  assets/cast.gdshader
+940c0b247a267ac565f509d3ff011b7868a7a3e0ba4f2e51984b6d502855872e  src/walker.gd
+0f90e18c711943f5230cc0c3872478cc26d5530335a363f80e9671abda531c96  src/local.gd
+91de5c5c139937cbe9499c5b8dc5ca86bd865059fe090d663d43f99619c8ef0a  src/streets.gd
+60c4fae11d5dd6ecbc5aad23cb23391cc78ed9ad135113fa68ebb5927c4b1668  src/hud.gd
+25b30e1588e401c81869dde799cd1c4d23464a675250aae59e8cef9117fb344d  tests/prompt4_character_test.gd
+ca51202aa0297717eb0877fb5d295d09f2b630c0eec24250e1c35ad17b38656e  tests/prompt4_persistence_test.gd
+900fc27a6e9f83344c7d94d6482391018f7ffbb8725d568ca31a713710d617d3  tests/wardrobe_readability.gd
+
+Godot commands (within a private profile):
+
+godot --headless --import
+
+godot --headless -s res://tests/ledger_test.gd
+
+godot --headless -s res://tests/prompt4_persistence_test.gd
+
+godot --headless -s res://tests/wardrobe_readability.gd
+
+P4_QA_DATA="$XDG_DATA_HOME" godot --headless -s res://tests/prompt4_character_test.gd -- --p4-candidate
+
+godot --headless --fixed-fps 60 -- --test
+
+Actual exit/results:
+HOTSO_P4_CHARACTER_CHECKS 499 FAILURES []
+HOTSO ledger errors []
+HOTSO Prompt 4 persistence: 118/118 checks; 7 legacy look profiles; failures=[]
+HOTSO QA []
+WARDROBE_READABILITY options=39 checks=169 failures=[]

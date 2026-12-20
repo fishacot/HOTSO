@@ -1,0 +1,23 @@
+HOTSO Sol Bay and Azure — Scene detail and lighting
+Actual official Godot 4.5.1 Linux headless. New files checked independently against a clean duplicate. Windows and native raster have not been validated.
+9762d120853647142d44116598eb7bb618bec13a5fbc252dcbb33a3254f8d5ea  src/town.gd
+5efa48cab2bc4185bdd735701aea87aff5466217ab64b91a98bce06ee2e41354  src/light.gd
+45233b3eb8faa756ccca83c05867d0dab856213aaac93cde7a5acb1f65e0199e  src/public_space.gd
+ead7132591d61e0e4f91bb2d64a6d3123489f601ebedcb89a7b9645ae4f8eb13  src/rooms.gd
+7483a269a2f1f61ee36204dbd51412165775507c846dfd808a6fc54fccab73b8  src/interiors.gd
+ad36fe94d11d289a43cd4acb5ed43eb78fd1946703e2b8559f4ae1781a9c3251  src/facade.gd
+4167bd9f9e33cdf018b6e19a986203133bc817556f62ce145158d8e093adb131  src/blocks.gd
+d7e6fb58cdac9b018194ea67cc095f2b9fbf81337f41765b32b97f8d7edaf9fe  src/scene_detail_kit.gd
+84b4724ea9fc2863272a87517de8db29547049377ee0b8c012d6fc0bc0355cfa  assets/sky.gdshader
+dc38041874cae912dbd88b1d3ef6a47a04dcc6330362df3684e0741fb040052a  tests/scene_practicals_test.gd
+4a364f01958823c3ac2387907ed1d64f0fa73d100f3a39bfdea19a3fc2d44612  tests/scene_detail_gate.gd
+
+Regression outputs:
+HOTSO ledger errors []
+HOTSO Prompt 4 persistence: 118/118 checks; 7 legacy look profiles; failures=[]
+HOTSO QA []
+HOTSO_SCENE_CHECKS 128 FAILURES []
+HOTSO_PRACTICAL_POSITIONS [[1,"(0.0, 2.137, 0.72)",4.40000009536743,40.0,true],[4,"(0.0, 2.537, 0.49)",4.80000019073486,40.0,true],[12,"(0.0, 2.177, 0.76)",4.30000019073486,40.0,true]]
+HOTSO_PRACTICAL_CHECKS 53 FAILURES []
+
+Validation scope: 739 unchanged colliders, 16 untouched site / hinge transforms, 22 capsule paths, 8 seat anchors. 28,069→28,347 paint components; 897→899 MultiMesh batches; total local lights 133 unchanged. Existing actors, flight/main, ledger, source assets and save schema were not changed.
